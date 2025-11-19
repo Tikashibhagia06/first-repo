@@ -1,0 +1,76 @@
+/* PAGE LAYOUT */
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: darkblue;
+    height: 100vh;
+    font-family: Arial, sans-serif;    
+}
+
+/* SIDEBAR */
+.side-bar {
+    background-color: #2C2C3C;
+    color: #FFFFFF;
+    width: 260px;
+    height: 340px;
+    border-radius: 16px;
+    padding: 20px;
+    margin-right: 40px;
+}
+
+/* LIST BOX */
+.list {
+    width: 180px;
+    height: 120px;
+    background-color: #4F8CF7;
+    color: #FFFFFF;
+    margin-top: 20px;
+    margin-left: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.list:hover {
+    background-color: #FFFFFF;
+    color: #4F8CF7;
+}
+
+/* BUTTON */
+button {
+    width: 140px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: #4F8CF7;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #FFFFFF;
+    color: #4F8CF7;
+}
+
+/* TOGGLE SYSTEM */
+.toggle {
+    display: none;
+}
+
+.toggle:checked ~ .side-bar {
+    display: none;
+}
+
+.open {
+    display: none;
+}
+
+.toggle:checked ~ .close {
+    display: none;
+}
+
+.toggle:checked ~ .open {
+    display: block;
+}

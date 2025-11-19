@@ -1,0 +1,74 @@
+body{
+    background-color: rgb(177, 177, 152);
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+}
+.profile-card{
+    background-color: rgb(5, 92, 95);
+    display: flex;
+    align-items: center;
+    width: 450px;
+    justify-content: center;
+    flex-direction: column;
+    padding: 3px 0;
+    border-radius: 25px;
+}
+.image{
+    background-color: rgb(176, 176, 160);
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    margin-bottom: 20px ;
+    overflow: hidden;
+}
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.Name{
+    color: rgb(176, 176, 160);
+    margin-bottom: 10px;
+
+}
+.About{
+    color: rgb(176, 176, 160);
+    margin-bottom: 15px;
+
+}
+.hobbies{
+    color: rgb(176, 176, 160);
+    margin-bottom: 20px;
+
+}
+.icon{
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    color: rgb(9, 73, 75);
+    background-color: rgb(176, 176, 160) ;
+    height:40px ;
+    width: 170px;
+    margin-bottom:20px ;
+    border-radius: 15px;
+}
+.icon i:hover{
+    color: white;
+}
+button{
+    color: rgb(9, 99, 102);
+    background-color:rgb(176, 176, 160) ;
+    height:35px ;
+    width: 110;
+    border-radius: 6px ;
+    cursor: pointer;
+    border: none;
+}
+button:hover{
+    color: white;
+}
+butto:active{
+    scale: 1.1;
+}
